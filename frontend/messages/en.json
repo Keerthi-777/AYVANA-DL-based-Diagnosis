@@ -1,0 +1,347 @@
+{
+  "common": {
+    "appName": "AYVANA",
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again."
+  },
+  "home": {
+    "badge": "Powered by Advanced AI",
+    "title": "AI-Powered Skin & Crop Intelligence",
+    "subtitle": "Precision dermatology insights. Smart farming diagnostics. Powered by advanced AI.",
+    "featuresTitle": "Why Choose AYVANA?",
+    "featuresSubtitle": "Built for accuracy, designed for simplicity",
+    "features": {
+      "aiPowered": {
+        "title": "AI-Powered Analysis"
+      },
+      "trusted": {
+        "title": "Trusted & Secure"
+      },
+      "instant": {
+        "title": "Instant Results"
+      },
+      "severity": {
+        "title": "Severity Tracking"
+      }
+    },
+    "domainCards": {
+      "dermaLynx": {
+        "title": "DermaLynx AI",
+        "description": "AI-Powered Dermatology Intelligence for Skin Health Awareness.",
+        "cta": "Enter DermaLynx"
+      },
+      "agriLynx": {
+        "title": "AgriLynx AI",
+        "description": "Intelligent Crop Disease Detection for Smarter Farming Decisions.",
+        "cta": "Enter AgriLynx"
+      }
+    },
+    "stats": {
+      "ddiseases": "Dermatological Diseases Detected",
+      "adiseases": "Agricultural Diseases Detected",
+      "languages": "Languages Supported"
+    }
+  },
+  "navbar": {
+    "home": "Home",
+    "dermaLynx": "DermaLynx",
+    "agriLynx": "AgriLynx",
+    "signIn": "Sign In"
+  },
+  "footer": {
+    "description": "Deep Learning-Based Disease Diagnosis in Dermatology and Agriculture.",
+    "sections": {
+      "dermaLynx": {
+        "title": "DermaLynx AI",
+        "links": {
+          "chatbot": "AI Chatbot",
+          "knowledgeHub": "Knowledge Hub",
+          "severity": "Severity Check"
+        }
+      },
+      "agriLynx": {
+        "title": "AgriLynx AI",
+        "links": {
+          "chatbot": "AI Chatbot",
+          "knowledgeHub": "Knowledge Hub",
+          "severity": "Severity Check"
+        }
+      },
+      "platform": {
+        "title": "Platform",
+        "links": {
+          "signIn": "Sign In",
+          "createAccount": "Sign Up"
+        }
+      }
+    },
+    "copyright": "© {year} AYVANA. All rights reserved.",
+    "tagline": "⚠️ AI-Generated Advice | Not a Replacement for Professional Diagnosis."
+  },
+  "chatbot": {
+    "header": {
+      "title": "{domainLabel}",
+      "subtitle": "AI-powered assistant"
+    },
+    "welcomeMessage": "Welcome to {domainLabel}! I'm your AI assistant. Describe your {topic} or upload an image for analysis.",
+    "clearChat": "Clear",
+    "inputPlaceholder": "Type your message...",
+    "imageUploadTooltip": "Upload image",
+    "voiceRecordTooltip": "Start voice recording",
+    "voiceStopTooltip": "Stop recording",
+    "sendTooltip": "Send message",
+    "errorMessage": "Sorry, something went wrong. Please try again.",
+    "topics": {
+      "dermatology": "skin condition",
+      "agriculture": "crop issue"
+    },
+    "voiceMessage": "Sent a voice message",
+    "imageMessage": "Sent an image for analysis",
+    "transcribed": "Transcribed",
+    "responseLabel": "Response",
+    "modelDiagnosis": "Model diagnosis",
+    "confidence": "confidence",
+    "expertAnalysis": "Expert analysis",
+    "sessionExpired": "Your session has expired. Redirecting to login...",
+    "goBack": "Go back"
+  },
+  "severity": {
+    "title": "Severity Assessment",
+    "subtitle": "Complete the assessment below to determine severity level",
+    "progress": "Progress",
+    "assessButton": "Assess Severity",
+    "assessing": "Assessing...",
+    "loading": "Loading...",
+    "remedyHighDerma": "immediate consultation with a dermatologist",
+    "remedyHighAgri": "immediate treatment with appropriate fungicides/pesticides and consulting an agricultural specialist",
+    "remedyModerateDerma": "monitoring the condition and scheduling a dermatologist visit",
+    "remedyModerateAgri": "monitoring the crop closely and applying preventive treatments",
+    "remedyLowDerma": "continuing regular skin care practices and monitoring for changes",
+    "remedyLowAgri": "continuing regular crop maintenance and monitoring for changes",
+    "result": {
+      "low": "Low Severity",
+      "moderate": "Moderate Severity",
+      "high": "High Severity",
+      "severityLabel": "severity",
+      "recommendedActions": "Recommended Actions",
+      "buttons": {
+        "chat": "Chat with AI",
+        "learnMore": "Learn More"
+      }
+    },
+    "noQuestions": "No severity assessment available for this condition.",
+    "buttons": {
+      "chat": "Chat with AI",
+      "learnMore": "Learn More"
+    },
+    "toggleSidebar": "Toggle sidebar",
+    "sidebarTitle": "{domainLabel} Severity",
+    "sessionExpired": "Your session has expired. Redirecting to login...",
+    "assessmentFailed": "Failed to assess severity. Please try again.",
+    "remedyTemplate": "Based on your assessment score of {score}%, we recommend {remedy}.",
+    "dermatology": "dermatology",
+    "agriculture": "agriculture"
+  },
+  "knowledgeHub": {
+    "title": "{diseaseName}",
+    "subtitle": "Comprehensive guide and reference information",
+    "sections": {
+      "definition": "Definition",
+      "causes": "Causes",
+      "symptoms": "Symptoms",
+      "prevention": "Prevention",
+      "risk_factors": "Risk Factors",
+      "treatments": "Treatments"
+    },
+    "buttons": {
+      "severity": "Severity Assessment",
+      "chat": "Ask AI Chatbot"
+    },
+    "sidebarTitle": "{domainLabel} Knowledge Hub",
+    "loading": "Loading...",
+    "error": "Failed to load disease information. Please try again later.",
+    "noDefinition": "No definition available.",
+    "notFound": "Disease not found.",
+    "toggleSidebar": "Toggle sidebar",
+    "noData": "No information available."
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to your account to continue",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "submitButton": "Sign In",
+      "submitting": "Signing in...",
+      "noAccount": "Don't have an account?",
+      "signUpLink": "Sign up",
+      "backToHome": "Back to home"
+    },
+    "signup": {
+      "title": "Create your account",
+      "subtitle": "Join AYVANA for AI-powered diagnostics",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "confirmPasswordLabel": "Confirm Password",
+      "submitButton": "Create Account",
+      "submitting": "Creating Account...",
+      "hasAccount": "Already have an account?",
+      "signInLink": "Sign in",
+      "backToHome": "Back to home",
+      "errorPasswordMismatch": "Passwords do not match"
+    },
+    "errors": {
+      "loginFailed": "Login failed",
+      "signupFailed": "Signup failed"
+    }
+  },
+  "languageSelector": {
+    "label": "Select language",
+    "en": "English",
+    "te": "Telugu",
+    "hi": "Hindi",
+    "ta": "Tamil",
+    "fr": "French",
+    "es": "Spanish",
+    "de": "German"
+  },
+  "theme": {
+    "toggleLabel": "Toggle theme"
+  },
+  "dermatology": {
+    "title": "DermaLynx AI",
+    "subtitle": "AI-Powered Dermatology Intelligence for Skin Health Awareness",
+    "quickLinks": [
+      {
+        "label": "AI Chatbot",
+        "desc": "Discuss Your Skin Symptoms"
+      },
+      {
+        "label": "Severity Check",
+        "desc": "Assess Your Skin Condition"
+      },
+      {
+        "label": "Knowledge Hub",
+        "desc": "Explore Skin Disease Information"
+      }
+    ],
+    "open": "Open",
+    "databaseTitle": "Conditions Database"
+  },
+  "agriculture": {
+    "title": "AgriLynx AI",
+    "subtitle": "Intelligent Crop Disease Detection for Smarter Farming Decisions",
+    "quickLinks": [
+      {
+        "label": "AI Chatbot",
+        "desc": "Discuss Crop Health Issues"
+      },
+      {
+        "label": "Severity Check",
+        "desc": "Evaluate Skin Problem Severity"
+      },
+      {
+        "label": "Knowledge Hub",
+        "desc": "Browse Agricultural Disease Database"
+      }
+    ],
+    "open": "Open",
+    "databaseTitle": "Crop Disease Database",
+    "moreConditions": "more conditions"
+  },
+  "diseases": {
+    "dermatology": {
+      "actinic_keratosis": "Actinic Keratosis",
+      "basal_cell_carcinoma": "Basal Cell Carcinoma",
+      "benign_keratosis": "Benign Keratosis",
+      "fungal_infection": "Fungal Infection",
+      "melanocytic_nevus": "Melanocytic Nevus",
+      "melanoma": "Melanoma",
+      "psoriasis": "Psoriasis",
+      "seborrheic_keratoses": "Seborrheic Keratoses",
+      "squamous_cell_carcinoma": "Squamous Cell Carcinoma",
+      "viral_infection": "Viral Infection"
+    },
+    "agriculture": {
+      "apple_black_rot": "Apple Black Rot",
+      "apple_healthy": "Healthy Apple",
+      "apple_rust": "Apple Rust",
+      "apple_scab": "Apple Scab",
+      "cashew_anthracnose": "Cashew Anthracnose",
+      "cashew_gumosis": "Cashew Gumosis",
+      "cashew_healthy": "Healthy Cashew",
+      "cashew_leaf_miner": "Cashew Leaf Miner",
+      "cashew_red_rust": "Cashew Red Rust",
+      "cassava_bacterial_blight": "Cassava Bacterial Blight",
+      "cassava_brown_spot": "Cassava Brown Spot",
+      "cassava_green_mite": "Cassava Green Mite",
+      "cassava_healthy": "Healthy Cassava",
+      "cassava_mosaic": "Cassava Mosaic",
+      "corn_common_rust": "Corn Common Rust",
+      "corn_gray_leaf_spot": "Corn Gray Leaf Spot",
+      "corn_healthy": "Healthy Corn",
+      "corn_northern_leaf_blight": "Corn Northern Leaf Blight",
+      "cotton_bacterial_blight": "Cotton Bacterial Blight",
+      "cotton_curl_virus": "Cotton Curl Virus",
+      "cotton_healthy": "Healthy Cotton",
+      "cotton_herbicide_growth_damage": "Cotton Herbicide Growth Damage",
+      "cotton_leaf_hopper_jassids": "Cotton Leaf Hopper (Jassids)",
+      "cotton_leaf_redding": "Cotton Leaf Redding",
+      "cotton_leaf_variegation": "Cotton Leaf Variegation",
+      "cucumber_anthracnose": "Cucumber Anthracnose",
+      "cucumber_bacterial_wilt": "Cucumber Bacterial Wilt",
+      "cucumber_downy_mildew": "Cucumber Downy Mildew",
+      "cucumber_gummy_stem_blight": "Cucumber Gummy Stem Blight",
+      "cucumber_healthy": "Healthy Cucumber",
+      "grape_black_rot": "Grape Black Rot",
+      "grape_esca": "Grape Esca",
+      "grape_healthy": "Healthy Grape",
+      "grape_leaf_blight": "Grape Leaf Blight",
+      "groundnut_early_leaf_spot": "Groundnut Early Leaf Spot",
+      "groundnut_early_rust": "Groundnut Early Rust",
+      "groundnut_healthy": "Healthy Groundnut",
+      "groundnut_late_leaf_spot": "Groundnut Late Leaf Spot",
+      "groundnut_nutrition_deficiency": "Groundnut Nutrition Deficiency",
+      "groundnut_rust": "Groundnut Rust",
+      "lentil_ascochyta_blight": "Lentil Ascochyta Blight",
+      "lentil_healthy": "Healthy Lentil",
+      "lentil_powdery_mildew": "Lentil Powdery Mildew",
+      "lentil_rust": "Lentil Rust",
+      "onion_alternaria": "Onion Alternaria",
+      "onion_caterpillar": "Onion Caterpillar",
+      "onion_fusarium": "Onion Fusarium",
+      "onion_healthy": "Healthy Onion",
+      "onion_iris_yellow_virus": "Onion Iris Yellow Virus",
+      "onion_purple_blotch": "Onion Purple Blotch",
+      "onion_stemphylium_leaf_blight": "Onion Stemphylium Leaf Blight",
+      "potato_early_blight": "Potato Early Blight",
+      "potato_healthy": "Healthy Potato",
+      "potato_late_blight": "Potato Late Blight",
+      "rice_bacterial_blight": "Rice Bacterial Blight",
+      "rice_blast": "Rice Blast",
+      "rice_brown_spot": "Rice Brown Spot",
+      "rice_healthy": "Healthy Rice",
+      "rice_tungro": "Rice Tungro",
+      "soybean_caterpillar": "Soybean Caterpillar",
+      "soybean_diabrotica_speciosa": "Soybean Diabrotica Speciosa",
+      "soybean_healthy": "Healthy Soybean",
+      "tomato_bacterial_spot": "Tomato Bacterial Spot",
+      "tomato_early_blight": "Tomato Early Blight",
+      "tomato_healthy": "Healthy Tomato",
+      "tomato_late_blight": "Tomato Late Blight",
+      "tomato_leaf_mold": "Tomato Leaf Mold",
+      "tomato_mosaic_virus": "Tomato Mosaic Virus",
+      "tomato_septoria_leaf_spot": "Tomato Septoria Leaf Spot",
+      "tomato_target_spot": "Tomato Target Spot",
+      "tomato_two_spotted_spider_mite": "Tomato Two‑Spotted Spider Mite",
+      "tomato_yellow_leaf_curl_virus": "Tomato Yellow Leaf Curl Virus",
+      "wheat_brown_rust": "Wheat Brown Rust",
+      "wheat_healthy": "Healthy Wheat",
+      "wheat_leaf_blight": "Wheat Leaf Blight",
+      "wheat_mildew": "Wheat Mildew",
+      "wheat_septoria": "Wheat Septoria",
+      "wheat_tan_spot": "Wheat Tan Spot",
+      "wheat_yellow_rust": "Wheat Yellow Rust"
+    }
+  }
+}

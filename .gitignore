@@ -1,0 +1,230 @@
+# -------------------------------
+# Your existing rules (frontend / v0)
+# -------------------------------
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+
+# Common ignores (Node / Next.js)
+node_modules/
+.next/
+.env*.local
+.DS_Store
+
+# Models
+*.pth
+*.pt
+*.onnx
+
+# Virtual environment (already there)
+whisper_env/
+
+# Dataset (optional, but large)
+Dataset/
+
+# Specific large JSON file
+integrity_report.json
+# -------------------------------
+# Python / Backend (FastAPI, etc.)
+# -------------------------------
+
+# Virtual environments (very important to ignore!)
+whisper_env/
+venv/
+env/
+ENV/
+.venv/
+venv.bak/
+env.bak/
+
+# Bytecode and Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+.pytest_cache/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb
+# (If you want to keep some notebooks, remove the line above or comment it)
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+*.db
+
+# Environment variables (duplicate, but safe)
+.env
+.env.local
+.env.*.local
+
+# Secrets / keys
+*.key
+*.pem
+*.crt
+
+# Model files – large, not for Git
+*.pth
+*.pt
+*.onnx
+*.h5
+*.keras
+*.pb
+*.ckpt
+
+# Dataset folders – adjust if you have small sample data you want to track
+Dataset/
+datasets/
+!small_sample/   # optionally allow a tiny sample folder if needed
+
+# Uploaded media (static files created at runtime)
+backend/app/static/uploads/
+static/uploads/
+
+# -------------------------------
+# Node / Frontend (additional)
+# -------------------------------
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Next.js build output (already covered, but extra safety)
+.next/
+out/
+build/
+
+# Vercel
+.vercel
+
+# pnpm (if you use it)
+.pnpm-store/
+
+# -------------------------------
+# IDEs and Editors
+# -------------------------------
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# IntelliJ / PyCharm / WebStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-*
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+
+# -------------------------------
+# OS generated files
+# -------------------------------
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS (already has .DS_Store, but add more)
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Linux
+.directory
+*~
+
+# -------------------------------
+# Testing / coverage
+# -------------------------------
+
+.coverage
+.coverage.*
+.nyc_output/
+coverage/
+htmlcov/
+.tox/
+
+# -------------------------------
+# Temporary files
+# -------------------------------
+
+*.tmp
+*.temp
+*.cache
+*.bak
+*.swp
+*.swo
+*~
+
+# -------------------------------
+# Docker (if you add later)
+# -------------------------------
+
+docker-compose.override.yml
+.env.production
+
+# -------------------------------
+# Crash reports / logs
+# -------------------------------
+
+*.log
+crashlytics-build.properties

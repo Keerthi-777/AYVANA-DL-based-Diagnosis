@@ -1,0 +1,346 @@
+{
+  "common": {
+    "appName": "AYVANA",
+    "loading": "लोड हो रहा है...",
+    "error": "कुछ गलत हो गया। कृपया पुनः प्रयास करें।"
+  },
+  "home": {
+    "badge": "उन्नत AI द्वारा संचालित",
+    "title": "AI-संचालित त्वचा और फसल इंटेलिजेंस",
+    "subtitle": "सटीक त्वचाविज्ञान अंतर्दृष्टि। स्मार्ट कृषि निदान। उन्नत AI द्वारा संचालित।",
+    "featuresTitle": "AYVANA क्यों चुनें?",
+    "featuresSubtitle": "सटीकता के लिए निर्मित, सरलता के लिए डिज़ाइन किया गया",
+    "features": {
+      "aiPowered": {
+        "title": "AI-संचालित विश्लेषण"
+      },
+      "trusted": {
+        "title": "विश्वसनीय और सुरक्षित"
+      },
+      "instant": {
+        "title": "तुरंत परिणाम"
+      },
+      "severity": {
+        "title": "गंभीरता ट्रैकिंग"
+      }
+    },
+    "domainCards": {
+      "dermaLynx": {
+        "title": "DermaLynx AI",
+        "description": "त्वचा स्वास्थ्य जागरूकता के लिए AI-संचालित त्वचाविज्ञान बुद्धिमत्ता।",
+        "cta": "DermaLynx में प्रवेश करें"
+      },
+      "agriLynx": {
+        "title": "AgriLynx AI",
+        "description": "स्मार्ट कृषि निर्णयों के लिए बुद्धिमान फसल रोग का पता लगाना।",
+        "cta": "AgriLynx में प्रवेश करें"
+      }
+    },
+    "stats": {
+      "ddiseases": "त्वचा रोगों का पता लगाया गया",
+      "adiseases": "कृषि रोगों का पता लगाया गया",
+      "languages": "समर्थित भाषाएँ"
+    }
+  },
+  "navbar": {
+    "home": "होम",
+    "dermaLynx": "DermaLynx",
+    "agriLynx": "AgriLynx",
+    "signIn": "साइन इन"
+  },
+  "footer": {
+    "description": "डर्मेटोलॉजी और कृषि में डीप लर्निंग-आधारित रोग निदान।",
+    "sections": {
+      "dermaLynx": {
+        "title": "DermaLynx AI",
+        "links": {
+          "chatbot": "AI चैटबॉट",
+          "knowledgeHub": "नॉलेज हब",
+          "severity": "गंभीरता जांच"
+        }
+      },
+      "agriLynx": {
+        "title": "AgriLynx AI",
+        "links": {
+          "chatbot": "AI चैटबॉट",
+          "knowledgeHub": "नॉलेज हब",
+          "severity": "गंभीरता जांच"
+        }
+      },
+      "platform": {
+        "title": "प्लेटफॉर्म",
+        "links": {
+          "signIn": "साइन इन",
+          "createAccount": "साइन अप करें"
+        }
+      }
+    },
+    "copyright": "© {year} AYVANA। सर्वाधिकार सुरक्षित।",
+    "tagline": "⚠️ AI द्वारा उत्पन्न सलाह | पेशेवर निदान का विकल्प नहीं"
+  },
+  "chatbot": {
+    "header": {
+      "title": "{domainLabel}",
+      "subtitle": "AI-संचालित सहायक"
+    },
+    "welcomeMessage": "{domainLabel} में आपका स्वागत है! मैं आपका AI सहायक हूँ। अपने {topic} का वर्णन करें या विश्लेषण के लिए एक छवि अपलोड करें।",
+    "clearChat": "साफ़ करें",
+    "inputPlaceholder": "अपना संदेश टाइप करें...",
+    "imageUploadTooltip": "छवि अपलोड करें",
+    "voiceRecordTooltip": "आवाज रिकॉर्डिंग शुरू करें",
+    "voiceStopTooltip": "रिकॉर्डिंग बंद करें",
+    "sendTooltip": "संदेश भेजें",
+    "errorMessage": "क्षमा करें, कुछ गलत हो गया। कृपया पुनः प्रयास करें।",
+    "topics": {
+      "dermatology": "त्वचा की स्थिति",
+      "agriculture": "फसल समस्या"
+    },
+    "voiceMessage": "आवाज संदेश भेजा गया",
+    "imageMessage": "विश्लेषण के लिए छवि भेजी गई",
+    "transcribed": "लिप्यंतरित",
+    "responseLabel": "प्रतिक्रिया",
+    "modelDiagnosis": "मॉडल निदान",
+    "confidence": "विश्वास",
+    "expertAnalysis": "विशेषज्ञ विश्लेषण",
+    "sessionExpired": "आपका सत्र समाप्त हो गया है। लॉगिन पृष्ठ पर पुनर्निर्देशित किया जा रहा है...",
+    "goBack": "वापस जाएँ"
+  },
+  "severity": {
+    "title": "गंभीरता मूल्यांकन",
+    "subtitle": "गंभीरता स्तर निर्धारित करने के लिए नीचे दिए गए मूल्यांकन को पूरा करें",
+    "progress": "प्रगति",
+    "assessButton": "गंभीरता का आकलन करें",
+    "assessing": "आकलन हो रहा है...",
+    "loading": "लोड हो रहा है...",
+    "remedyHighDerma": "तुरंत त्वचा विशेषज्ञ से परामर्श लें",
+    "remedyHighAgri": "उपयुक्त कवकनाशी/कीटनाशकों के साथ तुरंत उपचार और कृषि विशेषज्ञ से परामर्श",
+    "remedyModerateDerma": "स्थिति की निगरानी और त्वचा विशेषज्ञ के पास जाने का कार्यक्रम बनाना",
+    "remedyModerateAgri": "फसल की बारीकी से निगरानी और निवारक उपचार लागू करना",
+    "remedyLowDerma": "नियमित त्वचा देखभाल प्रथाओं को जारी रखना और परिवर्तनों के लिए निगरानी करना",
+    "remedyLowAgri": "नियमित फसल रखरखाव जारी रखना और परिवर्तनों के लिए निगरानी करना",
+    "result": {
+      "low": "कम गंभीरता",
+      "moderate": "मध्यम गंभीरता",
+      "high": "उच्च गंभीरता",
+      "severityLabel": "गंभीरता",
+      "recommendedActions": "अनुशंसित कार्रवाई",
+      "buttons": {
+        "chat": "AI से चैट करें",
+        "learnMore": "और जानें"
+      }
+    },
+    "noQuestions": "इस स्थिति के लिए गंभीरता मूल्यांकन उपलब्ध नहीं है।",
+    "buttons": {
+      "chat": "AI से चैट करें",
+      "learnMore": "और जानें"
+    },
+    "toggleSidebar": "साइडबार टॉगल करें",
+    "sidebarTitle": "{domainLabel} गंभीरता",
+    "sessionExpired": "आपका सत्र समाप्त हो गया है। लॉगिन पृष्ठ पर पुनर्निर्देशित किया जा रहा है...",
+    "assessmentFailed": "गंभीरता का आकलन विफल रहा। कृपया पुनः प्रयास करें।",
+    "remedyTemplate": "आपके मूल्यांकन स्कोर {score}% के आधार पर, हम {remedy} की सलाह देते हैं।",
+    "dermatology": "त्वचाविज्ञान",
+    "agriculture": "कृषि"
+  },
+  "knowledgeHub": {
+    "title": "{diseaseName}",
+    "subtitle": "व्यापक मार्गदर्शिका और संदर्भ जानकारी",
+    "sections": {
+      "definition": "परिभाषा",
+      "causes": "कारण",
+      "symptoms": "लक्षण",
+      "prevention": "रोकथाम",
+      "risk_factors": "जोखिम कारक",
+      "treatments": "चिकित्सा"
+    },
+    "buttons": {
+      "severity": "गंभीरता मूल्यांकन",
+      "chat": "AI चैटबॉट से पूछें"
+    },
+    "sidebarTitle": "{domainLabel} नॉलेज हब",
+    "loading": "लोड हो रहा है...",
+    "error": "रोग की जानकारी लोड करने में विफल। कृपया बाद में पुनः प्रयास करें।",
+    "noDefinition": "कोई परिभाषा उपलब्ध नहीं है।",
+    "notFound": "रोग नहीं मिला।",
+    "toggleSidebar": "साइडबार टॉगल करें",
+    "noData": "कोई जानकारी उपलब्ध नहीं है।"
+  },
+  "auth": {
+    "login": {
+      "title": "वापस स्वागत है",
+      "subtitle": "जारी रखने के लिए अपने खाते में साइन इन करें",
+      "emailLabel": "ईमेल",
+      "passwordLabel": "पासवर्ड",
+      "submitButton": "साइन इन",
+      "submitting": "साइन इन हो रहा है...",
+      "noAccount": "खाता नहीं है?",
+      "signUpLink": "साइन अप करें",
+      "backToHome": "होम पर वापस जाएं"
+    },
+    "signup": {
+      "title": "अपना खाता बनाएं",
+      "subtitle": "AI-संचालित निदान के लिए AYVANA में शामिल हों",
+      "emailLabel": "ईमेल",
+      "passwordLabel": "पासवर्ड",
+      "confirmPasswordLabel": "पासवर्ड की पुष्टि करें",
+      "submitButton": "खाता बनाएं",
+      "submitting": "खाता बन रहा है...",
+      "hasAccount": "पहले से ही खाता है?",
+      "signInLink": "साइन इन",
+      "backToHome": "होम पर वापस जाएं",
+      "errorPasswordMismatch": "पासवर्ड मेल नहीं खाते"
+    },
+    "errors": {
+      "loginFailed": "लॉगिन विफल",
+      "signupFailed": "साइनअप विफल"
+    }
+  },
+  "languageSelector": {
+    "label": "भाषा चुनें",
+    "en": "अंग्रेज़ी",
+    "te": "तेलुगू",
+    "hi": "हिंदी",
+    "ta": "तमिल",
+    "fr": "फ़्रेंच",
+    "es": "स्पेनिश",
+    "de": "जर्मन"
+  },
+  "theme": {
+    "toggleLabel": "थीम बदलें"
+  },
+  "dermatology": {
+    "title": "DermaLynx AI",
+    "subtitle": "त्वचा स्वास्थ्य जागरूकता के लिए AI-संचालित त्वचाविज्ञान बुद्धिमत्ता",
+    "quickLinks": [
+      {
+        "label": "AI चैटबॉट",
+        "desc": "अपने त्वचा के लक्षणों पर चर्चा करें"
+      },
+      {
+        "label": "गंभीरता जांच",
+        "desc": "अपनी त्वचा की स्थिति का आकलन करें"
+      },
+      {
+        "label": "नॉलेज हब",
+        "desc": "त्वचा रोग की जानकारी देखें"
+      }
+    ],
+    "open": "खोलें",
+    "databaseTitle": "स्थितियाँ डेटाबेस"
+  },
+  "agriculture": {
+    "title": "AgriLynx AI",
+    "subtitle": "स्मार्ट कृषि निर्णयों के लिए बुद्धिमान फसल रोग का पता लगाना",
+    "quickLinks": [
+      {
+        "label": "AI चैटबॉट",
+        "desc": "फसल स्वास्थ्य मुद्दों पर चर्चा करें"
+      },
+      {
+        "label": "गंभीरता जांच",
+        "desc": "फसल रोग की गंभीरता का आकलन करें"
+      },
+      {
+        "label": "नॉलेज हब",
+        "desc": "कृषि रोग डेटाबेस ब्राउज़ करें"
+      }
+    ],
+    "open": "खोलें",
+    "databaseTitle": "फसल रोग डेटाबेस"
+  },
+  "diseases": {
+    "dermatology": {
+      "actinic_keratosis": "एक्टिनिक केराटोसिस",
+      "basal_cell_carcinoma": "बेसल सेल कार्सिनोमा",
+      "benign_keratosis": "बेनाइन केराटोसिस",
+      "fungal_infection": "फंगल इन्फेक्शन",
+      "melanocytic_nevus": "मेलानोसाइटिक नेवस",
+      "melanoma": "मेलानोमा",
+      "psoriasis": "सोरायसिस",
+      "seborrheic_keratoses": "सेबोरहाइक केराटोसिस",
+      "squamous_cell_carcinoma": "स्क्वामस सेल कार्सिनोमा",
+      "viral_infection": "वायरल इन्फेक्शन"
+    },
+    "agriculture": {
+      "apple_black_rot": "एप्पल ब्लैक रॉट",
+      "apple_healthy": "हेल्दी एप्पल",
+      "apple_rust": "एप्पल रस्ट",
+      "apple_scab": "एप्पल स्कैब",
+      "cashew_anthracnose": "काजू एंथ्रेक्नोज",
+      "cashew_gumosis": "काजू गमोसिस",
+      "cashew_healthy": "हेल्दी काजू",
+      "cashew_leaf_miner": "काजू लीफ माइनर",
+      "cashew_red_rust": "काजू रेड रस्ट",
+      "cassava_bacterial_blight": "कसावा बैक्टीरियल ब्लाइट",
+      "cassava_brown_spot": "कसावा ब्राउन स्पॉट",
+      "cassava_green_mite": "कसावा ग्रीन माइट",
+      "cassava_healthy": "हेल्दी कसावा",
+      "cassava_mosaic": "कसावा मोजेक",
+      "corn_common_rust": "कॉर्न कॉमन रस्ट",
+      "corn_gray_leaf_spot": "कॉर्न ग्रे लीफ स्पॉट",
+      "corn_healthy": "हेल्दी कॉर्न",
+      "corn_northern_leaf_blight": "कॉर्न नार्दर्न लीफ ब्लाइट",
+      "cotton_bacterial_blight": "कॉटन बैक्टीरियल ब्लाइट",
+      "cotton_curl_virus": "कॉटन कर्ल वायरस",
+      "cotton_healthy": "हेल्दी कॉटन",
+      "cotton_herbicide_growth_damage": "कॉटन हर्बिसाइड ग्रोथ डैमेज",
+      "cotton_leaf_hopper_jassids": "कॉटन लीफ हॉपर (जैसिड्स)",
+      "cotton_leaf_redding": "कॉटन लीफ रेडिंग",
+      "cotton_leaf_variegation": "कॉटन लीफ वेरिगेशन",
+      "cucumber_anthracnose": "कुकुम्बर एंथ्रेक्नोज",
+      "cucumber_bacterial_wilt": "कुकुम्बर बैक्टीरियल विल्ट",
+      "cucumber_downy_mildew": "कुकुम्बर डाउनी मिल्ड्यू",
+      "cucumber_gummy_stem_blight": "कुकुम्बर गमी स्टेम ब्लाइट",
+      "cucumber_healthy": "हेल्दी कुकुम्बर",
+      "grape_black_rot": "ग्रेप ब्लैक रॉट",
+      "grape_esca": "ग्रेप एस्का",
+      "grape_healthy": "हेल्दी ग्रेप",
+      "grape_leaf_blight": "ग्रेप लीफ ब्लाइट",
+      "groundnut_early_leaf_spot": "ग्राउंडनट अर्ली लीफ स्पॉट",
+      "groundnut_early_rust": "ग्राउंडनट अर्ली रस्ट",
+      "groundnut_healthy": "हेल्दी ग्राउंडनट",
+      "groundnut_late_leaf_spot": "ग्राउंडनट लेट लीफ स्पॉट",
+      "groundnut_nutrition_deficiency": "ग्राउंडनट न्यूट्रिशन डेफिसिएंसी",
+      "groundnut_rust": "ग्राउंडनट रस्ट",
+      "lentil_ascochyta_blight": "लेंटिल एस्कोचिटा ब्लाइट",
+      "lentil_healthy": "हेल्दी लेंटिल",
+      "lentil_powdery_mildew": "लेंटिल पाउडरी मिल्ड्यू",
+      "lentil_rust": "लेंटिल रस्ट",
+      "onion_alternaria": "अनियन अल्टरनेरिया",
+      "onion_caterpillar": "अनियन कैटरपिलर",
+      "onion_fusarium": "अनियन फ्यूजेरियम",
+      "onion_healthy": "हेल्दी अनियन",
+      "onion_iris_yellow_virus": "अनियन आइरिस येलो वायरस",
+      "onion_purple_blotch": "अनियन पर्पल ब्लॉच",
+      "onion_stemphylium_leaf_blight": "अनियन स्टेमफिलियम लीफ ब्लाइट",
+      "potato_early_blight": "पोटैटो अर्ली ब्लाइट",
+      "potato_healthy": "हेल्दी पोटैटो",
+      "potato_late_blight": "पोटैटो लेट ब्लाइट",
+      "rice_bacterial_blight": "राइस बैक्टीरियल ब्लाइट",
+      "rice_blast": "राइस ब्लास्ट",
+      "rice_brown_spot": "राइस ब्राउन स्पॉट",
+      "rice_healthy": "हेल्दी राइस",
+      "rice_tungro": "राइस टुंग्रो",
+      "soybean_caterpillar": "सोयाबीन कैटरपिलर",
+      "soybean_diabrotica_speciosa": "सोयाबीन डायब्रोटिका स्पेसिओसा",
+      "soybean_healthy": "हेल्दी सोयाबीन",
+      "tomato_bacterial_spot": "टमेटो बैक्टीरियल स्पॉट",
+      "tomato_early_blight": "टमेटो अर्ली ब्लाइट",
+      "tomato_healthy": "हेल्दी टमेटो",
+      "tomato_late_blight": "टमेटो लेट ब्लाइट",
+      "tomato_leaf_mold": "टमेटो लीफ मोल्ड",
+      "tomato_mosaic_virus": "टमेटो मोजेक वायरस",
+      "tomato_septoria_leaf_spot": "टमेटो सेप्टोरिया लीफ स्पॉट",
+      "tomato_target_spot": "टमेटो टारगेट स्पॉट",
+      "tomato_two_spotted_spider_mite": "टमेटो टू-स्पॉटेड स्पाइडर माइट",
+      "tomato_yellow_leaf_curl_virus": "टमेटो येलो लीफ कर्ल वायरस",
+      "wheat_brown_rust": "वीट ब्राउन रस्ट",
+      "wheat_healthy": "हेल्दी वीट",
+      "wheat_leaf_blight": "वीट लीफ ब्लाइट",
+      "wheat_mildew": "वीट मिल्ड्यू",
+      "wheat_septoria": "वीट सेप्टोरिया",
+      "wheat_tan_spot": "वीट टैन स्पॉट",
+      "wheat_yellow_rust": "वीट येलो रस्ट"
+    }
+  }
+}

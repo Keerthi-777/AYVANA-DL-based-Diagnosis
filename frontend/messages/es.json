@@ -1,0 +1,346 @@
+{
+  "common": {
+    "appName": "AYVANA",
+    "loading": "Cargando...",
+    "error": "Algo salió mal. Por favor, inténtelo de nuevo."
+  },
+  "home": {
+    "badge": "Impulsado por IA avanzada",
+    "title": "Inteligencia de piel y cultivos impulsada por IA",
+    "subtitle": "Información dermatológica de precisión. Diagnósticos agrícolas inteligentes. Impulsado por IA avanzada.",
+    "featuresTitle": "¿Por qué elegir AYVANA?",
+    "featuresSubtitle": "Construido para la precisión, diseñado para la simplicidad",
+    "features": {
+      "aiPowered": {
+        "title": "Análisis impulsado por IA"
+      },
+      "trusted": {
+        "title": "Confiable y seguro"
+      },
+      "instant": {
+        "title": "Resultados instantáneos"
+      },
+      "severity": {
+        "title": "Seguimiento de gravedad"
+      }
+    },
+    "domainCards": {
+      "dermaLynx": {
+        "title": "DermaLynx IA",
+        "description": "Inteligencia Dermatológica Impulsada por IA para la Concienciación de la Salud de la Piel.",
+        "cta": "Entrar en DermaLynx"
+      },
+      "agriLynx": {
+        "title": "AgriLynx IA",
+        "description": "Detección Inteligente de Enfermedades de Cultivos para Decisiones Agrícolas Más Inteligentes.",
+        "cta": "Entrar en AgriLynx"
+      }
+    },
+    "stats": {
+      "ddiseases": "Enfermedades dermatológicas detectadas",
+      "adiseases": "Enfermedades agrícolas detectadas",
+      "languages": "Idiomas compatibles"
+    }
+  },
+  "navbar": {
+    "home": "Inicio",
+    "dermaLynx": "DermaLynx",
+    "agriLynx": "AgriLynx",
+    "signIn": "Iniciar sesión"
+  },
+  "footer": {
+    "description": "Diagnóstico de Enfermedades Basado en Aprendizaje Profundo en Dermatología y Agricultura.",
+    "sections": {
+      "dermaLynx": {
+        "title": "DermaLynx IA",
+        "links": {
+          "chatbot": "Chatbot IA",
+          "knowledgeHub": "Centro de conocimiento",
+          "severity": "Verificación de gravedad"
+        }
+      },
+      "agriLynx": {
+        "title": "AgriLynx IA",
+        "links": {
+          "chatbot": "Chatbot IA",
+          "knowledgeHub": "Centro de conocimiento",
+          "severity": "Verificación de gravedad"
+        }
+      },
+      "platform": {
+        "title": "Plataforma",
+        "links": {
+          "signIn": "Iniciar sesión",
+          "createAccount": "Registrarse"
+        }
+      }
+    },
+    "copyright": "© {year} AYVANA. Todos los derechos reservados.",
+    "tagline": "⚠️ Asesoramiento Generado por IA | No Reemplaza el Diagnóstico Profesional."
+  },
+  "chatbot": {
+    "header": {
+      "title": "{domainLabel}",
+      "subtitle": "Asistente impulsado por IA"
+    },
+    "welcomeMessage": "¡Bienvenido a {domainLabel}! Soy tu asistente de IA. Describe tu {topic} o sube una imagen para análisis.",
+    "clearChat": "Limpiar",
+    "inputPlaceholder": "Escribe tu mensaje...",
+    "imageUploadTooltip": "Subir imagen",
+    "voiceRecordTooltip": "Comenzar grabación de voz",
+    "voiceStopTooltip": "Detener grabación",
+    "sendTooltip": "Enviar mensaje",
+    "errorMessage": "Lo sentimos, algo salió mal. Por favor, inténtelo de nuevo.",
+    "topics": {
+      "dermatology": "afección cutánea",
+      "agriculture": "problema de cultivo"
+    },
+    "voiceMessage": "Mensaje de voz enviado",
+    "imageMessage": "Imagen enviada para análisis",
+    "transcribed": "Transcrito",
+    "responseLabel": "Respuesta",
+    "modelDiagnosis": "Diagnóstico del modelo",
+    "confidence": "confianza",
+    "expertAnalysis": "Análisis experto",
+    "sessionExpired": "Su sesión ha expirado. Redirigiendo a la página de inicio de sesión...",
+    "goBack": "Volver"
+  },
+  "severity": {
+    "title": "Evaluación de gravedad",
+    "subtitle": "Complete la evaluación a continuación para determinar el nivel de gravedad",
+    "progress": "Progreso",
+    "assessButton": "Evaluar gravedad",
+    "assessing": "Evaluando...",
+    "loading": "Cargando...",
+    "remedyHighDerma": "consulta inmediata con un dermatólogo",
+    "remedyHighAgri": "tratamiento inmediato con fungicidas/pesticidas apropiados y consulta con un especialista agrícola",
+    "remedyModerateDerma": "monitoreo de la condición y programación de una visita al dermatólogo",
+    "remedyModerateAgri": "monitoreo cercano del cultivo y aplicación de tratamientos preventivos",
+    "remedyLowDerma": "continuar con las prácticas regulares de cuidado de la piel y monitorear cambios",
+    "remedyLowAgri": "continuar con el mantenimiento regular del cultivo y monitorear cambios",
+    "result": {
+      "low": "Gravedad baja",
+      "moderate": "Gravedad moderada",
+      "high": "Gravedad alta",
+      "severityLabel": "gravedad",
+      "recommendedActions": "Acciones recomendadas",
+      "buttons": {
+        "chat": "Chatear con IA",
+        "learnMore": "Saber más"
+      }
+    },
+    "noQuestions": "No hay evaluación de gravedad disponible para esta condición.",
+    "buttons": {
+      "chat": "Chatear con IA",
+      "learnMore": "Saber más"
+    },
+    "toggleSidebar": "Alternar barra lateral",
+    "sidebarTitle": "{domainLabel} Gravedad",
+    "sessionExpired": "Su sesión ha expirado. Redirigiendo a la página de inicio de sesión...",
+    "assessmentFailed": "Error al evaluar la gravedad. Por favor, inténtelo de nuevo.",
+    "remedyTemplate": "Según su puntuación de evaluación de {score}%, recomendamos {remedy}.",
+    "dermatology": "dermatología",
+    "agriculture": "agricultura"
+  },
+  "knowledgeHub": {
+    "title": "{diseaseName}",
+    "subtitle": "Guía completa e información de referencia",
+    "sections": {
+      "definition": "Definición",
+      "causes": "Causas",
+      "symptoms": "Síntomas",
+      "prevention": "Prevención",
+      "risk_factors": "Factores de riesgo",
+      "treatments": "Tratamientos"
+    },
+    "buttons": {
+      "severity": "Evaluación de gravedad",
+      "chat": "Preguntar al chatbot IA"
+    },
+    "sidebarTitle": "Centro de conocimiento de {domainLabel}",
+    "loading": "Cargando...",
+    "error": "Error al cargar la información de la enfermedad. Por favor, inténtelo de nuevo más tarde.",
+    "noDefinition": "No hay definición disponible.",
+    "notFound": "Enfermedad no encontrada.",
+    "toggleSidebar": "Alternar barra lateral",
+    "noData": "No hay información disponible."
+  },
+  "auth": {
+    "login": {
+      "title": "Bienvenido de nuevo",
+      "subtitle": "Inicie sesión en su cuenta para continuar",
+      "emailLabel": "Correo electrónico",
+      "passwordLabel": "Contraseña",
+      "submitButton": "Iniciar sesión",
+      "submitting": "Iniciando sesión...",
+      "noAccount": "¿No tienes una cuenta?",
+      "signUpLink": "Regístrate",
+      "backToHome": "Volver al inicio"
+    },
+    "signup": {
+      "title": "Crea tu cuenta",
+      "subtitle": "Únete a AYVANA para diagnósticos basados en IA",
+      "emailLabel": "Correo electrónico",
+      "passwordLabel": "Contraseña",
+      "confirmPasswordLabel": "Confirmar contraseña",
+      "submitButton": "Crear cuenta",
+      "submitting": "Creando cuenta...",
+      "hasAccount": "¿Ya tienes una cuenta?",
+      "signInLink": "Iniciar sesión",
+      "backToHome": "Volver al inicio",
+      "errorPasswordMismatch": "Las contraseñas no coinciden"
+    },
+    "errors": {
+      "loginFailed": "Error de inicio de sesión",
+      "signupFailed": "Error de registro"
+    }
+  },
+  "languageSelector": {
+    "label": "Seleccionar idioma",
+    "en": "Inglés",
+    "te": "Telugu",
+    "hi": "Hindi",
+    "ta": "Tamil",
+    "fr": "Francés",
+    "es": "Español",
+    "de": "Alemán"
+  },
+  "theme": {
+    "toggleLabel": "Cambiar tema"
+  },
+  "dermatology": {
+    "title": "DermaLynx AI",
+    "subtitle": "Inteligencia Dermatológica Impulsada por IA para la Concienciación de la Salud de la Piel",
+    "quickLinks": [
+      {
+        "label": "Chatbot IA",
+        "desc": "Discuta sus síntomas cutáneos"
+      },
+      {
+        "label": "Verificación de Gravedad",
+        "desc": "Evalúe su condición de la piel"
+      },
+      {
+        "label": "Centro de Conocimiento",
+        "desc": "Explore información sobre enfermedades de la piel"
+      }
+    ],
+    "open": "Abrir",
+    "databaseTitle": "Base de Datos de Afecciones"
+  },
+  "agriculture": {
+    "title": "AgriLynx AI",
+    "subtitle": "Detección Inteligente de Enfermedades de Cultivos para Decisiones Agrícolas Más Inteligentes",
+    "quickLinks": [
+      {
+        "label": "Chatbot IA",
+        "desc": "Discuta problemas de salud de cultivos"
+      },
+      {
+        "label": "Verificación de Gravedad",
+        "desc": "Evalúe la gravedad de la enfermedad del cultivo"
+      },
+      {
+        "label": "Centro de Conocimiento",
+        "desc": "Explorar Enfermedades Agrícolas"
+      }
+    ],
+    "open": "Abrir",
+    "databaseTitle": "Base de Datos de Enfermedades de Cultivos"
+  },
+  "diseases": {
+    "dermatology": {
+      "actinic_keratosis": "Queratosis actínica",
+      "basal_cell_carcinoma": "Carcinoma basocelular",
+      "benign_keratosis": "Queratosis benigna",
+      "fungal_infection": "Infección fúngica",
+      "melanocytic_nevus": "Nevo melanocítico",
+      "melanoma": "Melanoma",
+      "psoriasis": "Psoriasis",
+      "seborrheic_keratoses": "Queratosis seborreica",
+      "squamous_cell_carcinoma": "Carcinoma espinocelular",
+      "viral_infection": "Infección viral"
+    },
+    "agriculture": {
+      "apple_black_rot": "Podredumbre negra de la manzana",
+      "apple_healthy": "Manzana sana",
+      "apple_rust": "Roya del manzano",
+      "apple_scab": "Mota del manzano",
+      "cashew_anthracnose": "Antracnosis del anacardo",
+      "cashew_gumosis": "Gomosis del anacardo",
+      "cashew_healthy": "Anacardo sano",
+      "cashew_leaf_miner": "Minador de la hoja del anacardo",
+      "cashew_red_rust": "Roya roja del anacardo",
+      "cassava_bacterial_blight": "Añublo bacteriano de la yuca",
+      "cassava_brown_spot": "Mancha parda de la yuca",
+      "cassava_green_mite": "Ácaro verde de la yuca",
+      "cassava_healthy": "Yuca sana",
+      "cassava_mosaic": "Mosaico de la yuca",
+      "corn_common_rust": "Roya común del maíz",
+      "corn_gray_leaf_spot": "Mancha gris de la hoja del maíz",
+      "corn_healthy": "Maíz sano",
+      "corn_northern_leaf_blight": "Tizón foliar del maíz",
+      "cotton_bacterial_blight": "Añublo bacteriano del algodón",
+      "cotton_curl_virus": "Virus del rizado de la hoja del algodón",
+      "cotton_healthy": "Algodón sano",
+      "cotton_herbicide_growth_damage": "Daño por herbicida en el crecimiento del algodón",
+      "cotton_leaf_hopper_jassids": "Saltahojas del algodón (Jássidos)",
+      "cotton_leaf_redding": "Enrojecimiento de la hoja del algodón",
+      "cotton_leaf_variegation": "Variegación de la hoja del algodón",
+      "cucumber_anthracnose": "Antracnosis del pepino",
+      "cucumber_bacterial_wilt": "Marchitez bacteriana del pepino",
+      "cucumber_downy_mildew": "Mildiú velloso del pepino",
+      "cucumber_gummy_stem_blight": "Tizón gomoso del tallo del pepino",
+      "cucumber_healthy": "Pepino sano",
+      "grape_black_rot": "Podredumbre negra de la uva",
+      "grape_esca": "Esca de la vid",
+      "grape_healthy": "Uva sana",
+      "grape_leaf_blight": "Tizón foliar de la vid",
+      "groundnut_early_leaf_spot": "Mancha temprana de la hoja del cacahuate",
+      "groundnut_early_rust": "Roya temprana del cacahuate",
+      "groundnut_healthy": "Cacahuate sano",
+      "groundnut_late_leaf_spot": "Mancha tardía de la hoja del cacahuate",
+      "groundnut_nutrition_deficiency": "Deficiencia nutricional del cacahuate",
+      "groundnut_rust": "Roya del cacahuate",
+      "lentil_ascochyta_blight": "Ascochitosis de la lenteja",
+      "lentil_healthy": "Lenteja sana",
+      "lentil_powdery_mildew": "Oídio de la lenteja",
+      "lentil_rust": "Roya de la lenteja",
+      "onion_alternaria": "Alternaria de la cebolla",
+      "onion_caterpillar": "Oruga de la cebolla",
+      "onion_fusarium": "Fusariosis de la cebolla",
+      "onion_healthy": "Cebolla sana",
+      "onion_iris_yellow_virus": "Virus del enanismo amarillo del iris",
+      "onion_purple_blotch": "Mancha púrpura de la cebolla",
+      "onion_stemphylium_leaf_blight": "Tizón foliar por Stemphylium en cebolla",
+      "potato_early_blight": "Alternariosis de la patata",
+      "potato_healthy": "Patata sana",
+      "potato_late_blight": "Mildiú de la patata",
+      "rice_bacterial_blight": "Tizón bacteriano del arroz",
+      "rice_blast": "Piricularia del arroz",
+      "rice_brown_spot": "Mancha parda del arroz",
+      "rice_healthy": "Arroz sano",
+      "rice_tungro": "Tungro del arroz",
+      "soybean_caterpillar": "Oruga de la soja",
+      "soybean_diabrotica_speciosa": "Diabrotica de la soja",
+      "soybean_healthy": "Soja sana",
+      "tomato_bacterial_spot": "Mancha bacteriana del tomate",
+      "tomato_early_blight": "Alternariosis del tomate",
+      "tomato_healthy": "Tomate sano",
+      "tomato_late_blight": "Mildiú del tomate",
+      "tomato_leaf_mold": "Moho de la hoja del tomate",
+      "tomato_mosaic_virus": "Virus del mosaico del tomate",
+      "tomato_septoria_leaf_spot": "Septoriosis del tomate",
+      "tomato_target_spot": "Mancha de ojo de la hoja del tomate",
+      "tomato_two_spotted_spider_mite": "Araña roja común del tomate",
+      "tomato_yellow_leaf_curl_virus": "Virus del rizado amarillo del tomate",
+      "wheat_brown_rust": "Roya parda del trigo",
+      "wheat_healthy": "Trigo sano",
+      "wheat_leaf_blight": "Tizón foliar del trigo",
+      "wheat_mildew": "Oídio del trigo",
+      "wheat_septoria": "Septoriosis del trigo",
+      "wheat_tan_spot": "Mancha bronceada del trigo",
+      "wheat_yellow_rust": "Roya amarilla del trigo"
+    }
+  }
+}
